@@ -12,3 +12,7 @@ Bugs found so far from this:
 
 (4) Sprites rendering 8 pixels too far to the right.
 
+(5) Implemented PAL/NTSC mode timing (mostly, still work to do)
+
+(6) Re-implemented clock synchronization between cpu/gpu (and other components) to deal with observed jitter.
+
